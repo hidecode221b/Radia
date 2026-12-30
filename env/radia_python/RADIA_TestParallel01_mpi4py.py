@@ -156,7 +156,7 @@ if __name__=="__main__":
 
     #Magnet Material
     magBr = 1.67 #Remanent Magnetization
-    mm = rad.MatLin({0.05, 0.15}, magBr)
+    mm = rad.MatLin([0.05, 0.15], magBr)
     
     grp = HybridUndCenPart(_gap=gap, _gap_ofst=gapOffset, _nper=nPer, _air=air,
                            _lp=lp, _ch_p=chPole, _np=np, _np_tip=npTip, _mp=mp, _cp=cp,
